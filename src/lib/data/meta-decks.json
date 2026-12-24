@@ -1,8 +1,8 @@
 {
   "source": "lolchess.gg/meta",
   "patch": "v19.2b (시즌 19)",
-  "updatedAt": "2026-12-23T23:37:50.192Z",
-  "deckCount": 40,
+  "updatedAt": "2026-12-24T23:19:44.433Z",
+  "deckCount": 41,
   "decks": [
     {
       "id": "97635f91dc0a3eb9a300f92edeb9c4f4894b5f87",
@@ -417,6 +417,133 @@
       "style": "fast8"
     },
     {
+      "id": "a2aa4a81114c3acf588b6e84dcde154b39f2085d",
+      "name": "잭스 세라핀 리롤",
+      "tier": "hot",
+      "teamCost": 60,
+      "units": [
+        {
+          "key": "Nasus",
+          "name": "나서스",
+          "cost": 2,
+          "star": 3,
+          "items": [
+            "워모그의 갑옷",
+            "정령의 형상",
+            "크라운가드"
+          ],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Leona",
+          "name": "레오나",
+          "cost": 4,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "KSante",
+          "name": "크산테",
+          "cost": 3,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Vi",
+          "name": "바이",
+          "cost": 5,
+          "star": 2,
+          "items": [
+            "도적의 장갑"
+          ],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Lillia",
+          "name": "릴리아",
+          "cost": 1,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Kennen",
+          "name": "케넨",
+          "cost": 1,
+          "star": 3,
+          "items": [],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Jax",
+          "name": "잭스",
+          "cost": 2,
+          "star": 3,
+          "items": [
+            "피바라기",
+            "거인의 결의",
+            "쇼진의 창"
+          ],
+          "isCarry": true,
+          "row": 2
+        },
+        {
+          "key": "Seraphine",
+          "name": "세라핀",
+          "cost": 2,
+          "star": 3,
+          "items": [
+            "모렐로노미콘",
+            "공허의 지팡이",
+            "쇼진의 창"
+          ],
+          "isCarry": true,
+          "row": 3
+        }
+      ],
+      "carries": [
+        "잭스",
+        "세라핀"
+      ],
+      "augments": [
+        "TradeSector",
+        "PortableForge",
+        "JeweledLotus"
+      ],
+      "traits": [
+        {
+          "key": "Bodyguard",
+          "name": "경호대",
+          "count": 6
+        },
+        {
+          "key": "KDA",
+          "name": "K/DA",
+          "count": 2
+        },
+        {
+          "key": "EDM",
+          "name": "EDM",
+          "count": 2
+        },
+        {
+          "key": "Classical",
+          "name": "클래식",
+          "count": 1
+        }
+      ],
+      "topCost": 5,
+      "style": "fast8"
+    },
+    {
       "id": "8c5d66f780a4487af72a21708a69467051cdbc4b",
       "name": "전쟁기계 베인 그브",
       "tier": "hot",
@@ -573,21 +700,17 @@
       "style": "fast8"
     },
     {
-      "id": "a2aa4a81114c3acf588b6e84dcde154b39f2085d",
-      "name": "잭스 세라핀 리롤",
-      "tier": "hot",
-      "teamCost": 60,
+      "id": "760131acc99623db568020b660ea72ab513f0cd6",
+      "name": "고풍 자야",
+      "tier": "normal",
+      "teamCost": 117,
       "units": [
         {
-          "key": "Nasus",
-          "name": "나서스",
-          "cost": 2,
-          "star": 3,
-          "items": [
-            "워모그의 갑옷",
-            "정령의 형상",
-            "크라운가드"
-          ],
+          "key": "KSante",
+          "name": "크산테",
+          "cost": 3,
+          "star": 2,
+          "items": [],
           "isCarry": false,
           "row": 0
         },
@@ -601,61 +724,63 @@
           "row": 0
         },
         {
-          "key": "KSante",
-          "name": "크산테",
-          "cost": 3,
+          "key": "DrMundo",
+          "name": "문도 박사",
+          "cost": 5,
           "star": 2,
           "items": [],
           "isCarry": false,
           "row": 0
         },
         {
-          "key": "Vi",
-          "name": "바이",
+          "key": "LeeSin",
+          "name": "리 신",
           "cost": 5,
           "star": 2,
           "items": [
-            "도적의 장갑"
+            "밤의 끝자락",
+            "스테락의 도전",
+            "야수의 두루마리"
+          ],
+          "isCarry": true,
+          "row": 0
+        },
+        {
+          "key": "Wukong",
+          "name": "오공",
+          "cost": 4,
+          "star": 2,
+          "items": [
+            "가고일 돌갑옷",
+            "워모그의 갑옷",
+            "정령의 형상"
           ],
           "isCarry": false,
           "row": 0
         },
         {
-          "key": "Lillia",
-          "name": "릴리아",
-          "cost": 1,
+          "key": "MissFortune",
+          "name": "미스 포츈",
+          "cost": 5,
           "star": 2,
           "items": [],
           "isCarry": false,
-          "row": 0
+          "row": 3
         },
         {
-          "key": "Kennen",
-          "name": "케넨",
-          "cost": 1,
-          "star": 3,
+          "key": "Alune",
+          "name": "알룬",
+          "cost": 4,
+          "star": 2,
           "items": [],
           "isCarry": false,
-          "row": 0
+          "row": 3
         },
         {
-          "key": "Jax",
-          "name": "잭스",
-          "cost": 2,
-          "star": 3,
-          "items": [
-            "피바라기",
-            "거인의 결의",
-            "쇼진의 창"
-          ],
-          "isCarry": true,
-          "row": 2
-        },
-        {
-          "key": "Seraphine",
-          "name": "세라핀",
-          "cost": 2,
-          "star": 3,
+          "key": "Janna",
+          "name": "잔나",
+          "cost": 5,
+          "star": 2,
           "items": [
             "모렐로노미콘",
             "공허의 지팡이",
@@ -663,37 +788,50 @@
           ],
           "isCarry": true,
           "row": 3
+        },
+        {
+          "key": "Xayah",
+          "name": "자야",
+          "cost": 4,
+          "star": 2,
+          "items": [
+            "무한의 대검",
+            "최후의 속삭임",
+            "쇼진의 창"
+          ],
+          "isCarry": false,
+          "row": 3
         }
       ],
       "carries": [
-        "잭스",
-        "세라핀"
+        "리 신",
+        "잔나"
       ],
       "augments": [
-        "TradeSector",
-        "PortableForge",
-        "JeweledLotus"
+        "BodyguardTraining",
+        "EpicRolldown",
+        "SwordsmithII"
       ],
       "traits": [
         {
+          "key": "GuFeng",
+          "name": "고풍",
+          "count": 4
+        },
+        {
+          "key": "Manager",
+          "name": "매니저",
+          "count": 3
+        },
+        {
           "key": "Bodyguard",
           "name": "경호대",
-          "count": 6
-        },
-        {
-          "key": "KDA",
-          "name": "K/DA",
           "count": 2
         },
         {
-          "key": "EDM",
-          "name": "EDM",
+          "key": "Heartsteel",
+          "name": "HEARTSTEEL",
           "count": 2
-        },
-        {
-          "key": "Classical",
-          "name": "클래식",
-          "count": 1
         }
       ],
       "topCost": 5,
@@ -834,14 +972,45 @@
       "style": "fast8"
     },
     {
-      "id": "760131acc99623db568020b660ea72ab513f0cd6",
-      "name": "고풍 자야",
+      "id": "98271c2420a4a52fb6e8ca2eda01b2a72be2ee62",
+      "name": "재즈 아리 스미치",
       "tier": "normal",
-      "teamCost": 117,
+      "teamCost": 99,
       "units": [
+        {
+          "key": "Garen",
+          "name": "가렌",
+          "cost": 4,
+          "star": 2,
+          "items": [
+            "가고일 돌갑옷",
+            "스테락의 도전",
+            "스테락의 도전"
+          ],
+          "isCarry": false,
+          "row": 0
+        },
         {
           "key": "KSante",
           "name": "크산테",
+          "cost": 3,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Illaoi",
+          "name": "일라오이",
+          "cost": 2,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Galio",
+          "name": "갈리오",
           "cost": 3,
           "star": 2,
           "items": [],
@@ -853,67 +1022,27 @@
           "name": "레오나",
           "cost": 4,
           "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "DrMundo",
-          "name": "문도 박사",
-          "cost": 5,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "LeeSin",
-          "name": "리 신",
-          "cost": 5,
-          "star": 2,
-          "items": [
-            "밤의 끝자락",
-            "스테락의 도전",
-            "야수의 두루마리"
-          ],
-          "isCarry": true,
-          "row": 0
-        },
-        {
-          "key": "Wukong",
-          "name": "오공",
-          "cost": 4,
-          "star": 2,
           "items": [
             "가고일 돌갑옷",
-            "워모그의 갑옷",
-            "정령의 형상"
+            "크라운가드",
+            "수호자의 맹세"
           ],
           "isCarry": false,
           "row": 0
         },
         {
-          "key": "MissFortune",
-          "name": "미스 포츈",
-          "cost": 5,
+          "key": "Lucian",
+          "name": "루시안",
+          "cost": 2,
           "star": 2,
           "items": [],
           "isCarry": false,
           "row": 3
         },
         {
-          "key": "Alune",
-          "name": "알룬",
+          "key": "Yuumi",
+          "name": "유미",
           "cost": 4,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 3
-        },
-        {
-          "key": "Janna",
-          "name": "잔나",
-          "cost": 5,
           "star": 2,
           "items": [
             "모렐로노미콘",
@@ -924,38 +1053,49 @@
           "row": 3
         },
         {
-          "key": "Xayah",
-          "name": "자야",
+          "key": "Smeech",
+          "name": "스미치",
+          "cost": 7,
+          "star": 2,
+          "items": [
+            "도적의 장갑"
+          ],
+          "isCarry": false,
+          "row": 3
+        },
+        {
+          "key": "Ahri",
+          "name": "아리",
           "cost": 4,
           "star": 2,
           "items": [
-            "무한의 대검",
-            "최후의 속삭임",
-            "쇼진의 창"
+            "쇼진의 창",
+            "보석 건틀릿",
+            "타격대의 철퇴"
           ],
-          "isCarry": false,
+          "isCarry": true,
           "row": 3
         }
       ],
       "carries": [
-        "리 신",
-        "잔나"
+        "유미",
+        "아리"
       ],
       "augments": [
-        "BodyguardTraining",
-        "EpicRolldown",
-        "SwordsmithII"
+        "CasterApprentice",
+        "CyberneticUplink2",
+        "GlassCannonII"
       ],
       "traits": [
         {
-          "key": "GuFeng",
-          "name": "고풍",
-          "count": 4
+          "key": "Jazz",
+          "name": "재즈",
+          "count": 3
         },
         {
-          "key": "Manager",
-          "name": "매니저",
-          "count": 3
+          "key": "Choreographer",
+          "name": "안무가",
+          "count": 2
         },
         {
           "key": "Bodyguard",
@@ -963,12 +1103,12 @@
           "count": 2
         },
         {
-          "key": "Heartsteel",
-          "name": "HEARTSTEEL",
+          "key": "Frontman",
+          "name": "프론트맨",
           "count": 2
         }
       ],
-      "topCost": 5,
+      "topCost": 7,
       "style": "fast8"
     },
     {
@@ -1110,39 +1250,32 @@
       "style": "fast8"
     },
     {
-      "id": "98271c2420a4a52fb6e8ca2eda01b2a72be2ee62",
-      "name": "재즈 아리 스미치",
+      "id": "1b68cebd10a7cfffa16ba6a5bd35dd96bc1e80d3",
+      "name": "알리스타 오로라",
       "tier": "normal",
-      "teamCost": 99,
+      "teamCost": 90,
       "units": [
         {
-          "key": "Garen",
-          "name": "가렌",
+          "key": "Alistar",
+          "name": "알리스타",
           "cost": 4,
           "star": 2,
           "items": [
-            "가고일 돌갑옷",
-            "스테락의 도전",
-            "스테락의 도전"
+            "수호자의 맹세",
+            "수호자의 맹세",
+            "수호자의 맹세"
           ],
           "isCarry": false,
           "row": 0
         },
         {
-          "key": "KSante",
-          "name": "크산테",
-          "cost": 3,
+          "key": "Locke",
+          "name": "로크",
+          "cost": 4,
           "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "Illaoi",
-          "name": "일라오이",
-          "cost": 2,
-          "star": 2,
-          "items": [],
+          "items": [
+            "도적의 장갑"
+          ],
           "isCarry": false,
           "row": 0
         },
@@ -1156,30 +1289,44 @@
           "row": 0
         },
         {
-          "key": "Leona",
-          "name": "레오나",
-          "cost": 4,
+          "key": "Swain",
+          "name": "스웨인",
+          "cost": 3,
           "star": 2,
-          "items": [
-            "가고일 돌갑옷",
-            "크라운가드",
-            "수호자의 맹세"
-          ],
+          "items": [],
           "isCarry": false,
           "row": 0
         },
         {
-          "key": "Lucian",
-          "name": "루시안",
-          "cost": 2,
+          "key": "InfernalIdol",
+          "name": "지옥의 우상",
+          "cost": 0,
+          "star": 1,
+          "items": [],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Pyke",
+          "name": "파이크",
+          "cost": 5,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 2
+        },
+        {
+          "key": "Bard",
+          "name": "바드",
+          "cost": 3,
           "star": 2,
           "items": [],
           "isCarry": false,
           "row": 3
         },
         {
-          "key": "Yuumi",
-          "name": "유미",
+          "key": "Mel",
+          "name": "멜",
           "cost": 4,
           "star": 2,
           "items": [
@@ -1191,19 +1338,8 @@
           "row": 3
         },
         {
-          "key": "Smeech",
-          "name": "스미치",
-          "cost": 7,
-          "star": 2,
-          "items": [
-            "도적의 장갑"
-          ],
-          "isCarry": false,
-          "row": 3
-        },
-        {
-          "key": "Ahri",
-          "name": "아리",
+          "key": "Aurora",
+          "name": "오로라",
           "cost": 4,
           "star": 2,
           "items": [
@@ -1216,37 +1352,37 @@
         }
       ],
       "carries": [
-        "유미",
-        "아리"
+        "멜",
+        "오로라"
       ],
       "augments": [
-        "CasterApprentice",
-        "CyberneticUplink2",
-        "GlassCannonII"
+        "MoneyHungry",
+        "PromisedProtection",
+        "StaffsmithII"
       ],
       "traits": [
         {
-          "key": "Jazz",
-          "name": "재즈",
+          "key": "Rock",
+          "name": "락",
           "count": 3
         },
         {
-          "key": "Choreographer",
-          "name": "안무가",
-          "count": 2
-        },
-        {
-          "key": "Bodyguard",
-          "name": "경호대",
+          "key": "Swiftstriker",
+          "name": "신속타격대",
           "count": 2
         },
         {
           "key": "Frontman",
           "name": "프론트맨",
           "count": 2
+        },
+        {
+          "key": "Jazz",
+          "name": "재즈",
+          "count": 2
         }
       ],
-      "topCost": 7,
+      "topCost": 5,
       "style": "fast8"
     },
     {
@@ -1551,142 +1687,6 @@
       "style": "fast8"
     },
     {
-      "id": "1b68cebd10a7cfffa16ba6a5bd35dd96bc1e80d3",
-      "name": "알리스타 오로라",
-      "tier": "normal",
-      "teamCost": 90,
-      "units": [
-        {
-          "key": "Alistar",
-          "name": "알리스타",
-          "cost": 4,
-          "star": 2,
-          "items": [
-            "수호자의 맹세",
-            "수호자의 맹세",
-            "수호자의 맹세"
-          ],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "Locke",
-          "name": "로크",
-          "cost": 4,
-          "star": 2,
-          "items": [
-            "도적의 장갑"
-          ],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "Galio",
-          "name": "갈리오",
-          "cost": 3,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "Swain",
-          "name": "스웨인",
-          "cost": 3,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "InfernalIdol",
-          "name": "지옥의 우상",
-          "cost": 0,
-          "star": 1,
-          "items": [],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "Pyke",
-          "name": "파이크",
-          "cost": 5,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 2
-        },
-        {
-          "key": "Bard",
-          "name": "바드",
-          "cost": 3,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 3
-        },
-        {
-          "key": "Mel",
-          "name": "멜",
-          "cost": 4,
-          "star": 2,
-          "items": [
-            "모렐로노미콘",
-            "공허의 지팡이",
-            "쇼진의 창"
-          ],
-          "isCarry": true,
-          "row": 3
-        },
-        {
-          "key": "Aurora",
-          "name": "오로라",
-          "cost": 4,
-          "star": 2,
-          "items": [
-            "쇼진의 창",
-            "보석 건틀릿",
-            "타격대의 철퇴"
-          ],
-          "isCarry": true,
-          "row": 3
-        }
-      ],
-      "carries": [
-        "멜",
-        "오로라"
-      ],
-      "augments": [
-        "MoneyHungry",
-        "PromisedProtection",
-        "StaffsmithII"
-      ],
-      "traits": [
-        {
-          "key": "Rock",
-          "name": "락",
-          "count": 3
-        },
-        {
-          "key": "Swiftstriker",
-          "name": "신속타격대",
-          "count": 2
-        },
-        {
-          "key": "Frontman",
-          "name": "프론트맨",
-          "count": 2
-        },
-        {
-          "key": "Jazz",
-          "name": "재즈",
-          "count": 2
-        }
-      ],
-      "topCost": 5,
-      "style": "fast8"
-    },
-    {
       "id": "748b7f15a870d7d1e566b0b368f677b5618b0c3d",
       "name": "[상징] Heart 아펠리오스",
       "tier": "normal",
@@ -1818,6 +1818,144 @@
         {
           "key": "KDA",
           "name": "K/DA",
+          "count": 2
+        }
+      ],
+      "topCost": 5,
+      "style": "fast8"
+    },
+    {
+      "id": "7e630ee1ef8a9ec888295014312cd047f24d643a",
+      "name": "[상징] 7펜타킬 케일",
+      "tier": "normal",
+      "teamCost": 78,
+      "units": [
+        {
+          "key": "Yorick",
+          "name": "요릭",
+          "cost": 4,
+          "star": 2,
+          "items": [
+            "가고일 돌갑옷",
+            "정령의 형상",
+            "워모그의 갑옷"
+          ],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Locke",
+          "name": "로크",
+          "cost": 4,
+          "star": 2,
+          "items": [
+            "펜타킬 상징",
+            "보석 건틀릿",
+            "정의의 손길"
+          ],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Mordekaiser",
+          "name": "모데카이저",
+          "cost": 5,
+          "star": 2,
+          "items": [
+            "밤의 끝자락",
+            "구인수의 격노검",
+            "피바라기"
+          ],
+          "isCarry": true,
+          "row": 0
+        },
+        {
+          "key": "Swain",
+          "name": "스웨인",
+          "cost": 3,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "InfernalIdol",
+          "name": "지옥의 우상",
+          "cost": 0,
+          "star": 1,
+          "items": [],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Olaf",
+          "name": "올라프",
+          "cost": 1,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Viego",
+          "name": "비에고",
+          "cost": 3,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 2
+        },
+        {
+          "key": "Kayle",
+          "name": "케일",
+          "cost": 4,
+          "star": 2,
+          "items": [
+            "구인수의 격노검",
+            "보석 건틀릿",
+            "공허의 지팡이"
+          ],
+          "isCarry": true,
+          "row": 3
+        },
+        {
+          "key": "Karthus",
+          "name": "카서스",
+          "cost": 2,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 3
+        }
+      ],
+      "carries": [
+        "모데카이저",
+        "케일"
+      ],
+      "augments": [
+        "PentakillCrown",
+        "Verticality2",
+        "BaronsLair"
+      ],
+      "traits": [
+        {
+          "key": "Pentakill",
+          "name": "펜타킬",
+          "count": 6
+        },
+        {
+          "key": "Rock",
+          "name": "락",
+          "count": 3
+        },
+        {
+          "key": "Juggernaut",
+          "name": "전쟁기계",
+          "count": 2
+        },
+        {
+          "key": "Swiftstriker",
+          "name": "신속타격대",
           "count": 2
         }
       ],
@@ -1976,144 +2114,6 @@
         {
           "key": "Illbeats",
           "name": "일류 비트",
-          "count": 2
-        }
-      ],
-      "topCost": 5,
-      "style": "fast8"
-    },
-    {
-      "id": "7e630ee1ef8a9ec888295014312cd047f24d643a",
-      "name": "[상징] 7펜타킬 케일",
-      "tier": "normal",
-      "teamCost": 78,
-      "units": [
-        {
-          "key": "Yorick",
-          "name": "요릭",
-          "cost": 4,
-          "star": 2,
-          "items": [
-            "가고일 돌갑옷",
-            "정령의 형상",
-            "워모그의 갑옷"
-          ],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "Locke",
-          "name": "로크",
-          "cost": 4,
-          "star": 2,
-          "items": [
-            "펜타킬 상징",
-            "보석 건틀릿",
-            "정의의 손길"
-          ],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "Mordekaiser",
-          "name": "모데카이저",
-          "cost": 5,
-          "star": 2,
-          "items": [
-            "밤의 끝자락",
-            "구인수의 격노검",
-            "피바라기"
-          ],
-          "isCarry": true,
-          "row": 0
-        },
-        {
-          "key": "Swain",
-          "name": "스웨인",
-          "cost": 3,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "InfernalIdol",
-          "name": "지옥의 우상",
-          "cost": 0,
-          "star": 1,
-          "items": [],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "Olaf",
-          "name": "올라프",
-          "cost": 1,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "Viego",
-          "name": "비에고",
-          "cost": 3,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 2
-        },
-        {
-          "key": "Kayle",
-          "name": "케일",
-          "cost": 4,
-          "star": 2,
-          "items": [
-            "구인수의 격노검",
-            "보석 건틀릿",
-            "공허의 지팡이"
-          ],
-          "isCarry": true,
-          "row": 3
-        },
-        {
-          "key": "Karthus",
-          "name": "카서스",
-          "cost": 2,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 3
-        }
-      ],
-      "carries": [
-        "모데카이저",
-        "케일"
-      ],
-      "augments": [
-        "PentakillCrown",
-        "Verticality2",
-        "BaronsLair"
-      ],
-      "traits": [
-        {
-          "key": "Pentakill",
-          "name": "펜타킬",
-          "count": 6
-        },
-        {
-          "key": "Rock",
-          "name": "락",
-          "count": 3
-        },
-        {
-          "key": "Juggernaut",
-          "name": "전쟁기계",
-          "count": 2
-        },
-        {
-          "key": "Swiftstriker",
-          "name": "신속타격대",
           "count": 2
         }
       ],
@@ -2542,6 +2542,126 @@
       "style": "fast8"
     },
     {
+      "id": "78372d7b533edbd3278341f09811c4b170a49893",
+      "name": "신동 말자하",
+      "tier": "normal",
+      "teamCost": 57,
+      "units": [
+        {
+          "key": "Amumu",
+          "name": "아무무",
+          "cost": 3,
+          "star": 3,
+          "items": [
+            "가고일 돌갑옷",
+            "정령의 형상",
+            "크라운가드"
+          ],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Ekko",
+          "name": "에코",
+          "cost": 3,
+          "star": 3,
+          "items": [
+            "가고일 돌갑옷",
+            "정령의 형상",
+            "크라운가드"
+          ],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Braum",
+          "name": "브라움",
+          "cost": 3,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 1
+        },
+        {
+          "key": "Neeko",
+          "name": "니코",
+          "cost": 1,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 3
+        },
+        {
+          "key": "Lux",
+          "name": "럭스",
+          "cost": 2,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 3
+        },
+        {
+          "key": "Alune",
+          "name": "알룬",
+          "cost": 4,
+          "star": 2,
+          "items": [
+            "쇼진의 창",
+            "모렐로노미콘",
+            "공허의 지팡이"
+          ],
+          "isCarry": true,
+          "row": 3
+        },
+        {
+          "key": "Malzahar",
+          "name": "말자하",
+          "cost": 3,
+          "star": 3,
+          "items": [
+            "마법공학 총검",
+            "보석 건틀릿",
+            "타격대의 철퇴"
+          ],
+          "isCarry": true,
+          "row": 3
+        }
+      ],
+      "carries": [
+        "알룬",
+        "말자하"
+      ],
+      "augments": [
+        "Staffsmith",
+        "HeroicGrabBagPlus",
+        "StaffsmithII"
+      ],
+      "traits": [
+        {
+          "key": "Prodigy",
+          "name": "신동",
+          "count": 5
+        },
+        {
+          "key": "Juggernaut",
+          "name": "전쟁기계",
+          "count": 2
+        },
+        {
+          "key": "Emo",
+          "name": "이모코어",
+          "count": 1
+        },
+        {
+          "key": "TrueDamage",
+          "name": "True Damage",
+          "count": 1
+        }
+      ],
+      "topCost": 4,
+      "style": "fast8"
+    },
+    {
       "id": "504ce7eb270af402d3c8deb522df0b55d98d407d",
       "name": "매니저 아리 알룬",
       "tier": "normal",
@@ -2681,16 +2801,16 @@
       "style": "fast8"
     },
     {
-      "id": "6fb00f0924d25e33ebb14701fc63daa387acaf2d",
-      "name": "K/DA 니코 리롤",
+      "id": "ff6f176da97232acf9942aace8192ce494d8b283",
+      "name": "재즈 블라디미르 제리",
       "tier": "normal",
-      "teamCost": 63,
+      "teamCost": 108,
       "units": [
         {
-          "key": "Gragas",
-          "name": "그라가스",
-          "cost": 2,
-          "star": 3,
+          "key": "Rell",
+          "name": "렐",
+          "cost": 5,
+          "star": 2,
           "items": [
             "가고일 돌갑옷",
             "워모그의 갑옷",
@@ -2700,17 +2820,8 @@
           "row": 0
         },
         {
-          "key": "Lillia",
-          "name": "릴리아",
-          "cost": 1,
-          "star": 3,
-          "items": [],
-          "isCarry": false,
-          "row": 2
-        },
-        {
-          "key": "Ekko",
-          "name": "에코",
+          "key": "KSante",
+          "name": "크산테",
           "cost": 3,
           "star": 2,
           "items": [],
@@ -2718,7 +2829,287 @@
           "row": 2
         },
         {
-          "key": "AkaliAP",
+          "key": "Nasus",
+          "name": "나서스",
+          "cost": 2,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 2
+        },
+        {
+          "key": "Vladimir",
+          "name": "블라디미르",
+          "cost": 5,
+          "star": 2,
+          "items": [
+            "푸른 파수꾼",
+            "모렐로노미콘",
+            "적응형 투구"
+          ],
+          "isCarry": false,
+          "row": 2
+        },
+        {
+          "key": "Galio",
+          "name": "갈리오",
+          "cost": 3,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 2
+        },
+        {
+          "key": "Swain",
+          "name": "스웨인",
+          "cost": 3,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 2
+        },
+        {
+          "key": "Bard",
+          "name": "바드",
+          "cost": 3,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 3
+        },
+        {
+          "key": "Smeech",
+          "name": "스미치",
+          "cost": 7,
+          "star": 2,
+          "items": [
+            "피바라기",
+            "거인의 결의",
+            "스테락의 도전"
+          ],
+          "isCarry": true,
+          "row": 3
+        },
+        {
+          "key": "Zeri",
+          "name": "제리",
+          "cost": 5,
+          "star": 2,
+          "items": [
+            "무한의 대검",
+            "쇼진의 창",
+            "최후의 속삭임"
+          ],
+          "isCarry": true,
+          "row": 3
+        }
+      ],
+      "carries": [
+        "스미치",
+        "제리"
+      ],
+      "augments": [
+        "MaxLevel10",
+        "BirthdayReunion",
+        "LateGameScaling"
+      ],
+      "traits": [
+        {
+          "key": "Jazz",
+          "name": "재즈",
+          "count": 3
+        },
+        {
+          "key": "Bodyguard",
+          "name": "경호대",
+          "count": 2
+        },
+        {
+          "key": "Classical",
+          "name": "클래식",
+          "count": 2
+        },
+        {
+          "key": "Arcanist",
+          "name": "비전 마법사",
+          "count": 2
+        }
+      ],
+      "topCost": 7,
+      "style": "fast8"
+    },
+    {
+      "id": "ada999833d67cca8cbfdad98c7101f39f9af5dc4",
+      "name": "재즈 자야",
+      "tier": "normal",
+      "teamCost": 105,
+      "units": [
+        {
+          "key": "Galio",
+          "name": "갈리오",
+          "cost": 3,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Illaoi",
+          "name": "일라오이",
+          "cost": 2,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Rell",
+          "name": "렐",
+          "cost": 5,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Wukong",
+          "name": "오공",
+          "cost": 4,
+          "star": 2,
+          "items": [
+            "가고일 돌갑옷",
+            "워모그의 갑옷",
+            "정령의 형상"
+          ],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Lucian",
+          "name": "루시안",
+          "cost": 2,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 3
+        },
+        {
+          "key": "Yone",
+          "name": "요네",
+          "cost": 4,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 3
+        },
+        {
+          "key": "Yuumi",
+          "name": "유미",
+          "cost": 4,
+          "star": 2,
+          "items": [
+            "모렐로노미콘",
+            "공허의 지팡이",
+            "쇼진의 창"
+          ],
+          "isCarry": true,
+          "row": 3
+        },
+        {
+          "key": "Smeech",
+          "name": "스미치",
+          "cost": 7,
+          "star": 2,
+          "items": [
+            "피바라기",
+            "거인의 결의",
+            "스테락의 도전"
+          ],
+          "isCarry": true,
+          "row": 3
+        },
+        {
+          "key": "Xayah",
+          "name": "자야",
+          "cost": 4,
+          "star": 2,
+          "items": [
+            "무한의 대검",
+            "최후의 속삭임",
+            "쇼진의 창"
+          ],
+          "isCarry": false,
+          "row": 3
+        }
+      ],
+      "carries": [
+        "유미",
+        "스미치"
+      ],
+      "augments": [
+        "BodyguardTraining",
+        "EpicRolldown",
+        "SwordsmithII"
+      ],
+      "traits": [
+        {
+          "key": "Jazz",
+          "name": "재즈",
+          "count": 3
+        },
+        {
+          "key": "Frontman",
+          "name": "프론트맨",
+          "count": 2
+        },
+        {
+          "key": "Illbeats",
+          "name": "일류 비트",
+          "count": 2
+        },
+        {
+          "key": "GuFeng",
+          "name": "고풍",
+          "count": 2
+        }
+      ],
+      "topCost": 7,
+      "style": "fast8"
+    },
+    {
+      "id": "e2f6add78fedd1c2b875422d17682a3123e8e699",
+      "name": "True Damage 세나",
+      "tier": "normal",
+      "teamCost": 84,
+      "units": [
+        {
+          "key": "Ekko",
+          "name": "에코",
+          "cost": 3,
+          "star": 3,
+          "items": [
+            "가고일 돌갑옷",
+            "저녁갑주",
+            "크라운가드"
+          ],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Amumu",
+          "name": "아무무",
+          "cost": 3,
+          "star": 3,
+          "items": [
+            "가고일 돌갑옷",
+            "정령의 형상",
+            "크라운가드"
+          ],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Akali",
           "name": "아칼리",
           "cost": 5,
           "star": 2,
@@ -2729,79 +3120,92 @@
           "row": 2
         },
         {
-          "key": "Leona",
-          "name": "레오나",
-          "cost": 4,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 2
-        },
-        {
-          "key": "Evelynn",
-          "name": "이블린",
+          "key": "Senna",
+          "name": "세나",
           "cost": 3,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 3
-        },
-        {
-          "key": "Seraphine",
-          "name": "세라핀",
-          "cost": 2,
           "star": 3,
           "items": [
-            "모렐로노미콘",
-            "공허의 지팡이",
+            "쇼진의 창",
+            "무한의 대검",
             "쇼진의 창"
           ],
           "isCarry": true,
           "row": 3
         },
         {
-          "key": "Neeko",
-          "name": "니코",
-          "cost": 1,
-          "star": 3,
+          "key": "MissFortune",
+          "name": "미스 포츈",
+          "cost": 5,
+          "star": 2,
           "items": [
             "쇼진의 창",
-            "보석 건틀릿",
-            "타격대의 철퇴"
+            "붉은 덩굴정령",
+            "무한의 대검"
           ],
           "isCarry": true,
+          "row": 3
+        },
+        {
+          "key": "Yasuo",
+          "name": "야스오",
+          "cost": 4,
+          "star": 2,
+          "items": [
+            "피바라기",
+            "거인의 결의",
+            "스테락의 도전"
+          ],
+          "isCarry": false,
+          "row": 3
+        },
+        {
+          "key": "Yone",
+          "name": "요네",
+          "cost": 4,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 3
+        },
+        {
+          "key": "Kennen",
+          "name": "케넨",
+          "cost": 1,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
           "row": 3
         }
       ],
       "carries": [
-        "세라핀",
-        "니코"
+        "세나",
+        "미스 포츈"
       ],
       "augments": [
-        "GachaAddict",
-        "CyberneticUplink2",
-        "StaffsmithII"
+        "PainintoPassion",
+        "HeroicGrabBagPlus",
+        "SwordsmithII"
       ],
       "traits": [
         {
-          "key": "KDA",
-          "name": "K/DA",
-          "count": 6
+          "key": "TrueDamage",
+          "name": "True Damage",
+          "count": 5
+        },
+        {
+          "key": "Hitmaker",
+          "name": "스타 제조기",
+          "count": 2
+        },
+        {
+          "key": "Slayer",
+          "name": "학살자",
+          "count": 2
         },
         {
           "key": "Juggernaut",
           "name": "전쟁기계",
-          "count": 2
-        },
-        {
-          "key": "Bodyguard",
-          "name": "경호대",
-          "count": 2
-        },
-        {
-          "key": "Prodigy",
-          "name": "신동",
-          "count": 2
+          "count": 1
         }
       ],
       "topCost": 5,
@@ -3062,255 +3466,6 @@
       "style": "fast8"
     },
     {
-      "id": "78372d7b533edbd3278341f09811c4b170a49893",
-      "name": "신동 말자하",
-      "tier": "normal",
-      "teamCost": 57,
-      "units": [
-        {
-          "key": "Amumu",
-          "name": "아무무",
-          "cost": 3,
-          "star": 3,
-          "items": [
-            "가고일 돌갑옷",
-            "정령의 형상",
-            "크라운가드"
-          ],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "Ekko",
-          "name": "에코",
-          "cost": 3,
-          "star": 3,
-          "items": [
-            "가고일 돌갑옷",
-            "정령의 형상",
-            "크라운가드"
-          ],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "Braum",
-          "name": "브라움",
-          "cost": 3,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 1
-        },
-        {
-          "key": "Neeko",
-          "name": "니코",
-          "cost": 1,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 3
-        },
-        {
-          "key": "Lux",
-          "name": "럭스",
-          "cost": 2,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 3
-        },
-        {
-          "key": "Alune",
-          "name": "알룬",
-          "cost": 4,
-          "star": 2,
-          "items": [
-            "쇼진의 창",
-            "모렐로노미콘",
-            "공허의 지팡이"
-          ],
-          "isCarry": true,
-          "row": 3
-        },
-        {
-          "key": "Malzahar",
-          "name": "말자하",
-          "cost": 3,
-          "star": 3,
-          "items": [
-            "마법공학 총검",
-            "보석 건틀릿",
-            "타격대의 철퇴"
-          ],
-          "isCarry": true,
-          "row": 3
-        }
-      ],
-      "carries": [
-        "알룬",
-        "말자하"
-      ],
-      "augments": [
-        "Staffsmith",
-        "HeroicGrabBagPlus",
-        "StaffsmithII"
-      ],
-      "traits": [
-        {
-          "key": "Prodigy",
-          "name": "신동",
-          "count": 5
-        },
-        {
-          "key": "Juggernaut",
-          "name": "전쟁기계",
-          "count": 2
-        },
-        {
-          "key": "Emo",
-          "name": "이모코어",
-          "count": 1
-        },
-        {
-          "key": "TrueDamage",
-          "name": "True Damage",
-          "count": 1
-        }
-      ],
-      "topCost": 4,
-      "style": "fast8"
-    },
-    {
-      "id": "81777acba188f7df0f5a6bbd3ee5902a2c58b6d2",
-      "name": "하이퍼팝 직스 세라핀",
-      "tier": "normal",
-      "teamCost": 60,
-      "units": [
-        {
-          "key": "Kobuko",
-          "name": "코부코",
-          "cost": 1,
-          "star": 3,
-          "items": [
-            "가고일 돌갑옷",
-            "가고일 돌갑옷",
-            "정령의 형상"
-          ],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "Swain",
-          "name": "스웨인",
-          "cost": 3,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 1
-        },
-        {
-          "key": "Garen",
-          "name": "가렌",
-          "cost": 4,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 1
-        },
-        {
-          "key": "Ziggs",
-          "name": "직스",
-          "cost": 1,
-          "star": 3,
-          "items": [
-            "구인수의 격노검",
-            "보석 건틀릿",
-            "타격대의 철퇴"
-          ],
-          "isCarry": true,
-          "row": 3
-        },
-        {
-          "key": "Seraphine",
-          "name": "세라핀",
-          "cost": 2,
-          "star": 3,
-          "items": [
-            "쇼진의 창",
-            "모렐로노미콘",
-            "공허의 지팡이"
-          ],
-          "isCarry": true,
-          "row": 3
-        },
-        {
-          "key": "Teemo",
-          "name": "티모",
-          "cost": 5,
-          "star": 2,
-          "items": [
-            "쇼진의 창",
-            "보석 건틀릿",
-            "타격대의 철퇴"
-          ],
-          "isCarry": false,
-          "row": 3
-        },
-        {
-          "key": "Lulu",
-          "name": "룰루",
-          "cost": 2,
-          "star": 3,
-          "items": [],
-          "isCarry": false,
-          "row": 3
-        },
-        {
-          "key": "Tristana",
-          "name": "트리스타나",
-          "cost": 2,
-          "star": 3,
-          "items": [],
-          "isCarry": false,
-          "row": 3
-        }
-      ],
-      "carries": [
-        "직스",
-        "세라핀"
-      ],
-      "augments": [
-        "rerollexe",
-        "SoloPlate",
-        "StaffsmithII"
-      ],
-      "traits": [
-        {
-          "key": "Hyperpop",
-          "name": "하이퍼팝",
-          "count": 5
-        },
-        {
-          "key": "Frontman",
-          "name": "프론트맨",
-          "count": 2
-        },
-        {
-          "key": "Arcanist",
-          "name": "비전 마법사",
-          "count": 2
-        },
-        {
-          "key": "Choreographer",
-          "name": "안무가",
-          "count": 2
-        }
-      ],
-      "topCost": 5,
-      "style": "fast8"
-    },
-    {
       "id": "79f437336a235cd68cbaa2f18b76b056d939fa73",
       "name": "펜타킬 모데카이저",
       "tier": "normal",
@@ -3451,201 +3606,23 @@
       "style": "fast8"
     },
     {
-      "id": "ada999833d67cca8cbfdad98c7101f39f9af5dc4",
-      "name": "재즈 자야",
+      "id": "81777acba188f7df0f5a6bbd3ee5902a2c58b6d2",
+      "name": "하이퍼팝 직스 세라핀",
       "tier": "normal",
-      "teamCost": 105,
+      "teamCost": 60,
       "units": [
         {
-          "key": "Galio",
-          "name": "갈리오",
-          "cost": 3,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "Illaoi",
-          "name": "일라오이",
-          "cost": 2,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "Rell",
-          "name": "렐",
-          "cost": 5,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "Wukong",
-          "name": "오공",
-          "cost": 4,
-          "star": 2,
+          "key": "Kobuko",
+          "name": "코부코",
+          "cost": 1,
+          "star": 3,
           "items": [
             "가고일 돌갑옷",
-            "워모그의 갑옷",
+            "가고일 돌갑옷",
             "정령의 형상"
           ],
           "isCarry": false,
           "row": 0
-        },
-        {
-          "key": "Lucian",
-          "name": "루시안",
-          "cost": 2,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 3
-        },
-        {
-          "key": "Yone",
-          "name": "요네",
-          "cost": 4,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 3
-        },
-        {
-          "key": "Yuumi",
-          "name": "유미",
-          "cost": 4,
-          "star": 2,
-          "items": [
-            "모렐로노미콘",
-            "공허의 지팡이",
-            "쇼진의 창"
-          ],
-          "isCarry": true,
-          "row": 3
-        },
-        {
-          "key": "Smeech",
-          "name": "스미치",
-          "cost": 7,
-          "star": 2,
-          "items": [
-            "피바라기",
-            "거인의 결의",
-            "스테락의 도전"
-          ],
-          "isCarry": true,
-          "row": 3
-        },
-        {
-          "key": "Xayah",
-          "name": "자야",
-          "cost": 4,
-          "star": 2,
-          "items": [
-            "무한의 대검",
-            "최후의 속삭임",
-            "쇼진의 창"
-          ],
-          "isCarry": false,
-          "row": 3
-        }
-      ],
-      "carries": [
-        "유미",
-        "스미치"
-      ],
-      "augments": [
-        "BodyguardTraining",
-        "EpicRolldown",
-        "SwordsmithII"
-      ],
-      "traits": [
-        {
-          "key": "Jazz",
-          "name": "재즈",
-          "count": 3
-        },
-        {
-          "key": "Frontman",
-          "name": "프론트맨",
-          "count": 2
-        },
-        {
-          "key": "Illbeats",
-          "name": "일류 비트",
-          "count": 2
-        },
-        {
-          "key": "GuFeng",
-          "name": "고풍",
-          "count": 2
-        }
-      ],
-      "topCost": 7,
-      "style": "fast8"
-    },
-    {
-      "id": "ff6f176da97232acf9942aace8192ce494d8b283",
-      "name": "재즈 블라디미르 제리",
-      "tier": "normal",
-      "teamCost": 108,
-      "units": [
-        {
-          "key": "Rell",
-          "name": "렐",
-          "cost": 5,
-          "star": 2,
-          "items": [
-            "가고일 돌갑옷",
-            "워모그의 갑옷",
-            "크라운가드"
-          ],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "KSante",
-          "name": "크산테",
-          "cost": 3,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 2
-        },
-        {
-          "key": "Nasus",
-          "name": "나서스",
-          "cost": 2,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 2
-        },
-        {
-          "key": "Vladimir",
-          "name": "블라디미르",
-          "cost": 5,
-          "star": 2,
-          "items": [
-            "푸른 파수꾼",
-            "모렐로노미콘",
-            "적응형 투구"
-          ],
-          "isCarry": false,
-          "row": 2
-        },
-        {
-          "key": "Galio",
-          "name": "갈리오",
-          "cost": 3,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 2
         },
         {
           "key": "Swain",
@@ -3654,208 +3631,104 @@
           "star": 2,
           "items": [],
           "isCarry": false,
-          "row": 2
+          "row": 1
         },
         {
-          "key": "Bard",
-          "name": "바드",
-          "cost": 3,
+          "key": "Garen",
+          "name": "가렌",
+          "cost": 4,
           "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 1
+        },
+        {
+          "key": "Ziggs",
+          "name": "직스",
+          "cost": 1,
+          "star": 3,
+          "items": [
+            "구인수의 격노검",
+            "보석 건틀릿",
+            "타격대의 철퇴"
+          ],
+          "isCarry": true,
+          "row": 3
+        },
+        {
+          "key": "Seraphine",
+          "name": "세라핀",
+          "cost": 2,
+          "star": 3,
+          "items": [
+            "쇼진의 창",
+            "모렐로노미콘",
+            "공허의 지팡이"
+          ],
+          "isCarry": true,
+          "row": 3
+        },
+        {
+          "key": "Teemo",
+          "name": "티모",
+          "cost": 5,
+          "star": 2,
+          "items": [
+            "쇼진의 창",
+            "보석 건틀릿",
+            "타격대의 철퇴"
+          ],
+          "isCarry": false,
+          "row": 3
+        },
+        {
+          "key": "Lulu",
+          "name": "룰루",
+          "cost": 2,
+          "star": 3,
           "items": [],
           "isCarry": false,
           "row": 3
         },
         {
-          "key": "Smeech",
-          "name": "스미치",
-          "cost": 7,
-          "star": 2,
-          "items": [
-            "피바라기",
-            "거인의 결의",
-            "스테락의 도전"
-          ],
-          "isCarry": true,
-          "row": 3
-        },
-        {
-          "key": "Zeri",
-          "name": "제리",
-          "cost": 5,
-          "star": 2,
-          "items": [
-            "무한의 대검",
-            "쇼진의 창",
-            "최후의 속삭임"
-          ],
-          "isCarry": true,
+          "key": "Tristana",
+          "name": "트리스타나",
+          "cost": 2,
+          "star": 3,
+          "items": [],
+          "isCarry": false,
           "row": 3
         }
       ],
       "carries": [
-        "스미치",
-        "제리"
+        "직스",
+        "세라핀"
       ],
       "augments": [
-        "MaxLevel10",
-        "BirthdayReunion",
-        "LateGameScaling"
+        "rerollexe",
+        "SoloPlate",
+        "StaffsmithII"
       ],
       "traits": [
         {
-          "key": "Jazz",
-          "name": "재즈",
-          "count": 3
+          "key": "Hyperpop",
+          "name": "하이퍼팝",
+          "count": 5
         },
         {
-          "key": "Bodyguard",
-          "name": "경호대",
-          "count": 2
-        },
-        {
-          "key": "Classical",
-          "name": "클래식",
+          "key": "Frontman",
+          "name": "프론트맨",
           "count": 2
         },
         {
           "key": "Arcanist",
           "name": "비전 마법사",
           "count": 2
-        }
-      ],
-      "topCost": 7,
-      "style": "fast8"
-    },
-    {
-      "id": "e2f6add78fedd1c2b875422d17682a3123e8e699",
-      "name": "True Damage 세나",
-      "tier": "normal",
-      "teamCost": 84,
-      "units": [
-        {
-          "key": "Ekko",
-          "name": "에코",
-          "cost": 3,
-          "star": 3,
-          "items": [
-            "가고일 돌갑옷",
-            "저녁갑주",
-            "크라운가드"
-          ],
-          "isCarry": false,
-          "row": 0
         },
         {
-          "key": "Amumu",
-          "name": "아무무",
-          "cost": 3,
-          "star": 3,
-          "items": [
-            "가고일 돌갑옷",
-            "정령의 형상",
-            "크라운가드"
-          ],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "Akali",
-          "name": "아칼리",
-          "cost": 5,
-          "star": 2,
-          "items": [
-            "도적의 장갑"
-          ],
-          "isCarry": false,
-          "row": 2
-        },
-        {
-          "key": "Senna",
-          "name": "세나",
-          "cost": 3,
-          "star": 3,
-          "items": [
-            "쇼진의 창",
-            "무한의 대검",
-            "쇼진의 창"
-          ],
-          "isCarry": true,
-          "row": 3
-        },
-        {
-          "key": "MissFortune",
-          "name": "미스 포츈",
-          "cost": 5,
-          "star": 2,
-          "items": [
-            "쇼진의 창",
-            "붉은 덩굴정령",
-            "무한의 대검"
-          ],
-          "isCarry": true,
-          "row": 3
-        },
-        {
-          "key": "Yasuo",
-          "name": "야스오",
-          "cost": 4,
-          "star": 2,
-          "items": [
-            "피바라기",
-            "거인의 결의",
-            "스테락의 도전"
-          ],
-          "isCarry": false,
-          "row": 3
-        },
-        {
-          "key": "Yone",
-          "name": "요네",
-          "cost": 4,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 3
-        },
-        {
-          "key": "Kennen",
-          "name": "케넨",
-          "cost": 1,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 3
-        }
-      ],
-      "carries": [
-        "세나",
-        "미스 포츈"
-      ],
-      "augments": [
-        "PainintoPassion",
-        "HeroicGrabBagPlus",
-        "SwordsmithII"
-      ],
-      "traits": [
-        {
-          "key": "TrueDamage",
-          "name": "True Damage",
-          "count": 5
-        },
-        {
-          "key": "Hitmaker",
-          "name": "스타 제조기",
+          "key": "Choreographer",
+          "name": "안무가",
           "count": 2
-        },
-        {
-          "key": "Slayer",
-          "name": "학살자",
-          "count": 2
-        },
-        {
-          "key": "Juggernaut",
-          "name": "전쟁기계",
-          "count": 1
         }
       ],
       "topCost": 5,
@@ -3984,6 +3857,296 @@
         }
       ],
       "topCost": 4,
+      "style": "fast8"
+    },
+    {
+      "id": "21402c3243628f3f443b1c74c5d82946c69c6ee9",
+      "name": "6전쟁기계 유미",
+      "tier": "normal",
+      "teamCost": 90,
+      "units": [
+        {
+          "key": "Zac",
+          "name": "자크",
+          "cost": 4,
+          "star": 2,
+          "items": [
+            "가고일 돌갑옷",
+            "워모그의 갑옷",
+            "정령의 형상"
+          ],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Yorick",
+          "name": "요릭",
+          "cost": 4,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Taric",
+          "name": "타릭",
+          "cost": 1,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 1
+        },
+        {
+          "key": "Oceansong19Bongos",
+          "name": "봉고",
+          "cost": 0,
+          "star": 1,
+          "items": [],
+          "isCarry": false,
+          "row": 1
+        },
+        {
+          "key": "Braum",
+          "name": "브라움",
+          "cost": 3,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 1
+        },
+        {
+          "key": "Taliyah",
+          "name": "탈리야",
+          "cost": 5,
+          "star": 2,
+          "items": [
+            "쇼진의 창",
+            "모렐로노미콘",
+            "공허의 지팡이"
+          ],
+          "isCarry": true,
+          "row": 2
+        },
+        {
+          "key": "Annie",
+          "name": "애니",
+          "cost": 2,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 2
+        },
+        {
+          "key": "Yuumi",
+          "name": "유미",
+          "cost": 4,
+          "star": 2,
+          "items": [
+            "대천사의 지팡이",
+            "대천사의 지팡이",
+            "마법공학 총검"
+          ],
+          "isCarry": true,
+          "row": 3
+        },
+        {
+          "key": "Mel",
+          "name": "멜",
+          "cost": 4,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 3
+        },
+        {
+          "key": "Ekko",
+          "name": "에코",
+          "cost": 3,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 3
+        }
+      ],
+      "carries": [
+        "탈리야",
+        "유미"
+      ],
+      "augments": [
+        "SeraphimsStaff",
+        "CyberneticUplink2",
+        "StaffsmithII"
+      ],
+      "traits": [
+        {
+          "key": "Juggernaut",
+          "name": "전쟁기계",
+          "count": 6
+        },
+        {
+          "key": "BeachPop",
+          "name": "비치 팝",
+          "count": 3
+        },
+        {
+          "key": "Illbeats",
+          "name": "일류 비트",
+          "count": 2
+        },
+        {
+          "key": "Encore",
+          "name": "앙코르",
+          "count": 2
+        }
+      ],
+      "topCost": 5,
+      "style": "fast8"
+    },
+    {
+      "id": "fe93f034c6162d43ac5753bb254edfcf9c561be0",
+      "name": "락 베인 파이크",
+      "tier": "normal",
+      "teamCost": 75,
+      "units": [
+        {
+          "key": "Olaf",
+          "name": "올라프",
+          "cost": 1,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Camille",
+          "name": "카밀",
+          "cost": 2,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "InfernalIdol",
+          "name": "지옥의 우상",
+          "cost": 0,
+          "star": 4,
+          "items": [],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Swain",
+          "name": "스웨인",
+          "cost": 3,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Locke",
+          "name": "로크",
+          "cost": 4,
+          "star": 2,
+          "items": [
+            "보석 건틀릿",
+            "정의의 손길",
+            "밤의 끝자락"
+          ],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Yorick",
+          "name": "요릭",
+          "cost": 4,
+          "star": 2,
+          "items": [
+            "가고일 돌갑옷",
+            "워모그의 갑옷",
+            "정령의 형상"
+          ],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Pyke",
+          "name": "파이크",
+          "cost": 5,
+          "star": 2,
+          "items": [
+            "피바라기",
+            "밤의 끝자락",
+            "무한의 대검"
+          ],
+          "isCarry": true,
+          "row": 2
+        },
+        {
+          "key": "Varus",
+          "name": "바루스",
+          "cost": 1,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 3
+        },
+        {
+          "key": "Gnar",
+          "name": "나르",
+          "cost": 1,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 3
+        },
+        {
+          "key": "Vayne",
+          "name": "베인",
+          "cost": 4,
+          "star": 2,
+          "items": [
+            "구인수의 격노검",
+            "크라켄의 분노",
+            "최후의 속삭임"
+          ],
+          "isCarry": true,
+          "row": 3
+        }
+      ],
+      "carries": [
+        "파이크",
+        "베인"
+      ],
+      "augments": [
+        "MoneyHungry",
+        "AdvancedLoanPlus",
+        "RockAllNite"
+      ],
+      "traits": [
+        {
+          "key": "Rock",
+          "name": "락",
+          "count": 7
+        },
+        {
+          "key": "Pentakill",
+          "name": "펜타킬",
+          "count": 3
+        },
+        {
+          "key": "Juggernaut",
+          "name": "전쟁기계",
+          "count": 2
+        },
+        {
+          "key": "Trickshot",
+          "name": "재주꾼",
+          "count": 2
+        }
+      ],
+      "topCost": 5,
       "style": "fast8"
     },
     {
@@ -4259,153 +4422,6 @@
       "style": "fast8"
     },
     {
-      "id": "fe93f034c6162d43ac5753bb254edfcf9c561be0",
-      "name": "락 베인 파이크",
-      "tier": "normal",
-      "teamCost": 75,
-      "units": [
-        {
-          "key": "Olaf",
-          "name": "올라프",
-          "cost": 1,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "Camille",
-          "name": "카밀",
-          "cost": 2,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "InfernalIdol",
-          "name": "지옥의 우상",
-          "cost": 0,
-          "star": 4,
-          "items": [],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "Swain",
-          "name": "스웨인",
-          "cost": 3,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "Locke",
-          "name": "로크",
-          "cost": 4,
-          "star": 2,
-          "items": [
-            "보석 건틀릿",
-            "정의의 손길",
-            "밤의 끝자락"
-          ],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "Yorick",
-          "name": "요릭",
-          "cost": 4,
-          "star": 2,
-          "items": [
-            "가고일 돌갑옷",
-            "워모그의 갑옷",
-            "정령의 형상"
-          ],
-          "isCarry": false,
-          "row": 0
-        },
-        {
-          "key": "Pyke",
-          "name": "파이크",
-          "cost": 5,
-          "star": 2,
-          "items": [
-            "피바라기",
-            "밤의 끝자락",
-            "무한의 대검"
-          ],
-          "isCarry": true,
-          "row": 2
-        },
-        {
-          "key": "Varus",
-          "name": "바루스",
-          "cost": 1,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 3
-        },
-        {
-          "key": "Gnar",
-          "name": "나르",
-          "cost": 1,
-          "star": 2,
-          "items": [],
-          "isCarry": false,
-          "row": 3
-        },
-        {
-          "key": "Vayne",
-          "name": "베인",
-          "cost": 4,
-          "star": 2,
-          "items": [
-            "구인수의 격노검",
-            "크라켄의 분노",
-            "최후의 속삭임"
-          ],
-          "isCarry": true,
-          "row": 3
-        }
-      ],
-      "carries": [
-        "파이크",
-        "베인"
-      ],
-      "augments": [
-        "MoneyHungry",
-        "AdvancedLoanPlus",
-        "RockAllNite"
-      ],
-      "traits": [
-        {
-          "key": "Rock",
-          "name": "락",
-          "count": 7
-        },
-        {
-          "key": "Pentakill",
-          "name": "펜타킬",
-          "count": 3
-        },
-        {
-          "key": "Juggernaut",
-          "name": "전쟁기계",
-          "count": 2
-        },
-        {
-          "key": "Trickshot",
-          "name": "재주꾼",
-          "count": 2
-        }
-      ],
-      "topCost": 5,
-      "style": "fast8"
-    },
-    {
       "id": "748914af14e886521a5808126b64d742bb6cd975",
       "name": "아무무 바드 리롤",
       "tier": "normal",
@@ -4519,6 +4535,133 @@
         }
       ],
       "topCost": 4,
+      "style": "fast8"
+    },
+    {
+      "id": "6fb00f0924d25e33ebb14701fc63daa387acaf2d",
+      "name": "K/DA 니코 리롤",
+      "tier": "normal",
+      "teamCost": 63,
+      "units": [
+        {
+          "key": "Gragas",
+          "name": "그라가스",
+          "cost": 2,
+          "star": 3,
+          "items": [
+            "가고일 돌갑옷",
+            "워모그의 갑옷",
+            "크라운가드"
+          ],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "Lillia",
+          "name": "릴리아",
+          "cost": 1,
+          "star": 3,
+          "items": [],
+          "isCarry": false,
+          "row": 2
+        },
+        {
+          "key": "Ekko",
+          "name": "에코",
+          "cost": 3,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 2
+        },
+        {
+          "key": "AkaliAP",
+          "name": "아칼리",
+          "cost": 5,
+          "star": 2,
+          "items": [
+            "도적의 장갑"
+          ],
+          "isCarry": false,
+          "row": 2
+        },
+        {
+          "key": "Leona",
+          "name": "레오나",
+          "cost": 4,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 2
+        },
+        {
+          "key": "Evelynn",
+          "name": "이블린",
+          "cost": 3,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 3
+        },
+        {
+          "key": "Seraphine",
+          "name": "세라핀",
+          "cost": 2,
+          "star": 3,
+          "items": [
+            "모렐로노미콘",
+            "공허의 지팡이",
+            "쇼진의 창"
+          ],
+          "isCarry": true,
+          "row": 3
+        },
+        {
+          "key": "Neeko",
+          "name": "니코",
+          "cost": 1,
+          "star": 3,
+          "items": [
+            "쇼진의 창",
+            "보석 건틀릿",
+            "타격대의 철퇴"
+          ],
+          "isCarry": true,
+          "row": 3
+        }
+      ],
+      "carries": [
+        "세라핀",
+        "니코"
+      ],
+      "augments": [
+        "GachaAddict",
+        "CyberneticUplink2",
+        "StaffsmithII"
+      ],
+      "traits": [
+        {
+          "key": "KDA",
+          "name": "K/DA",
+          "count": 6
+        },
+        {
+          "key": "Juggernaut",
+          "name": "전쟁기계",
+          "count": 2
+        },
+        {
+          "key": "Bodyguard",
+          "name": "경호대",
+          "count": 2
+        },
+        {
+          "key": "Prodigy",
+          "name": "신동",
+          "count": 2
+        }
+      ],
+      "topCost": 5,
       "style": "fast8"
     },
     {
