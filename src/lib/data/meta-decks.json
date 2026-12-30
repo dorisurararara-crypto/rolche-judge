@@ -1,8 +1,8 @@
 {
   "source": "lolchess.gg/meta",
   "patch": "v19.2b (시즌 19)",
-  "updatedAt": "2026-12-29T02:08:15.822Z",
-  "deckCount": 41,
+  "updatedAt": "2026-12-30T00:03:16.250Z",
+  "deckCount": 42,
   "decks": [
     {
       "id": "97635f91dc0a3eb9a300f92edeb9c4f4894b5f87",
@@ -1109,6 +1109,142 @@
         {
           "key": "Bodyguard",
           "name": "경호대",
+          "count": 2
+        }
+      ],
+      "topCost": 7,
+      "style": "fast8"
+    },
+    {
+      "id": "6123ff6ed59a9f85e0bd0d4c5ecc3dd755ed3de3",
+      "name": "95 블라디미르 밸류",
+      "tier": "normal",
+      "teamCost": 114,
+      "units": [
+        {
+          "key": "Thresh",
+          "name": "쓰레쉬",
+          "cost": 4,
+          "star": 2,
+          "items": [
+            "가고일 돌갑옷",
+            "크라운가드",
+            "정령의 형상"
+          ],
+          "isCarry": false,
+          "row": 0
+        },
+        {
+          "key": "KSante",
+          "name": "크산테",
+          "cost": 3,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 1
+        },
+        {
+          "key": "Vi",
+          "name": "바이",
+          "cost": 5,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 1
+        },
+        {
+          "key": "Jax",
+          "name": "잭스",
+          "cost": 2,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 2
+        },
+        {
+          "key": "NunuWillump",
+          "name": "누누와 윌럼프",
+          "cost": 5,
+          "star": 2,
+          "items": [
+            "모렐로노미콘",
+            "이온 충격기",
+            "적응형 투구"
+          ],
+          "isCarry": true,
+          "row": 2
+        },
+        {
+          "key": "Vladimir",
+          "name": "블라디미르",
+          "cost": 5,
+          "star": 2,
+          "items": [
+            "쇼진의 창",
+            "보석 건틀릿",
+            "쇼진의 창"
+          ],
+          "isCarry": true,
+          "row": 2
+        },
+        {
+          "key": "Bard",
+          "name": "바드",
+          "cost": 3,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 3
+        },
+        {
+          "key": "Smeech",
+          "name": "스미치",
+          "cost": 7,
+          "star": 2,
+          "items": [
+            "도적의 장갑"
+          ],
+          "isCarry": false,
+          "row": 3
+        },
+        {
+          "key": "Mel",
+          "name": "멜",
+          "cost": 4,
+          "star": 2,
+          "items": [],
+          "isCarry": false,
+          "row": 3
+        }
+      ],
+      "carries": [
+        "누누와 윌럼프",
+        "블라디미르"
+      ],
+      "augments": [
+        "LearningFromExperience2",
+        "BigGrabBag",
+        "BoosterPackPlusPlus"
+      ],
+      "traits": [
+        {
+          "key": "Classical",
+          "name": "클래식",
+          "count": 2
+        },
+        {
+          "key": "Frontman",
+          "name": "프론트맨",
+          "count": 2
+        },
+        {
+          "key": "Bodyguard",
+          "name": "경호대",
+          "count": 2
+        },
+        {
+          "key": "EDM",
+          "name": "EDM",
           "count": 2
         }
       ],
